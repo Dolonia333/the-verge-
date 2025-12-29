@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - The Verge OKC</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>tailwind.config={theme:{extend:{colors:{dark:'#1a1a1a',cyan:'#f1b13e',purple:'#1e40af',yellow:'#f1b13e',pink:'#e11d48',offWhite:'#333333'}}}}</script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;900&family=Roboto+Condensed:wght@700&family=Space+Grotesk:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>*,html,body{margin:0;padding:0;box-sizing:border-box}html{overflow-x:hidden}body{font-family:'Inter',sans-serif;background:#f5f5f0;color:#1a1a1a;overflow-x:hidden}.font-bold,b,strong,h1,h2,h3,h4,h5,h6{font-family:'Roboto Condensed',sans-serif!important;font-weight:700!important}.glass{background:rgba(0,0,0,.05);backdrop-filter:blur(12px);border:1px solid rgba(0,0,0,.1)}.glow-cyan{box-shadow:0 0 20px rgba(241,177,62,.4)}.gradient-text{background:linear-gradient(135deg,#1a1a1a 0%,#f1b13e 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}.hover-lift{transition:transform .3s ease}.hover-lift:hover{transform:translateY(-5px)}.text-offWhite{color:#333!important}
+    .verge-top-bar { position: fixed; top: 0; left: 0; width: 100%; height: 100px; overflow: hidden; background-color: #f1b13e; z-index: 50; margin: 0; padding: 0; }
+    .pattern-layer { position: absolute; inset: 0; background-color: #f1b13e; z-index: 0; }
+    .pattern-layer svg { position: absolute; top: -100%; left: 0; width: 100%; height: 200%; animation: flowDown 4s linear infinite; } @keyframes flowDown { 0% { transform: translateY(0); } 100% { transform: translateY(50%); } }
+    .content-layer { position: relative; z-index: 2; height: 100%; max-width: 1400px; margin: 0 auto; padding: 0 40px; display: flex; align-items: center; justify-content: space-between; }
+    .nav-links { display: flex; gap: 25px; list-style: none; margin: 0; padding: 0; transition: opacity 0.3s ease; }
+    .nav-links a { color: #000; text-decoration: none; font-size: 17px; font-weight: 600; white-space: nowrap; transition: opacity 0.2s ease; }
+    .nav-links a:hover { opacity: 0.7; text-decoration: underline; }
+    /* Hamburger Menu */
+        .hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; padding: 10px; z-index: 60; }
+        .hamburger span { display: block; width: 25px; height: 3px; background: #000000; border-radius: 2px; transition: all 0.3s ease; }
+        .hamburger.active span:nth-child(1) { transform: rotate(45deg) translate(5px, 6px); }
+        .hamburger.active span:nth-child(2) { opacity: 0; }
+        .hamburger.active span:nth-child(3) { transform: rotate(-45deg) translate(5px, -6px); }
+        /* Mobile Menu */
+        .mobile-menu { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100vh; background: rgba(0,0,0,0.95); z-index: 55; flex-direction: column; justify-content: center; align-items: center; gap: 20px; }
+        .mobile-menu.active { display: flex; }
+        .mobile-menu a { color: white; text-decoration: none; font-size: 24px; font-weight: 500; padding: 10px 20px; transition: color 0.3s ease; }
+        .mobile-menu a:hover { color: #f1b13e; }
+        /* Mobile Responsive */
+        @media (max-width: 900px) { .nav-links { display: none; } .hamburger { display: flex; } .verge-top-bar { height: 70px; } .content-layer { padding: 0 15px; } }
+        @media (max-width: 640px) { .verge-top-bar { height: 60px; } }
+    </style>
+</head>
+<body>
+    <header class="verge-top-bar">
+                                                                                <div class="pattern-layer">
+            <svg viewBox="0 0 1920 200" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="1920" height="200" fill="#f1b13e"/>
+                <!-- Row 1: Left stripes \ -->
+                <polygon points="-200,0 0,0 200,100 0,100" fill="#000000"/>
+                <polygon points="100,0 300,0 500,100 300,100" fill="#000000"/>
+                <polygon points="400,0 600,0 800,100 600,100" fill="#000000"/>
+                <!-- Row 1: V shape -->
+                <polygon points="700,0 900,0 1000,100 800,100" fill="#000000"/>
+                <polygon points="900,0 1100,0 1000,100 800,100" fill="#000000"/>
+                <!-- Row 1: Right stripes / -->
+                <polygon points="900,100 1100,100 1300,0 1100,0" fill="#000000"/>
+                <polygon points="1200,100 1400,100 1600,0 1400,0" fill="#000000"/>
+                <polygon points="1500,100 1700,100 1900,0 1700,0" fill="#000000"/>
+                <polygon points="1800,100 2000,100 2200,0 2000,0" fill="#000000"/>
+                <!-- Row 2: Left stripes \ -->
+                <polygon points="-200,100 0,100 200,200 0,200" fill="#000000"/>
+                <polygon points="100,100 300,100 500,200 300,200" fill="#000000"/>
+                <polygon points="400,100 600,100 800,200 600,200" fill="#000000"/>
+                <!-- Row 2: V shape -->
+                <polygon points="700,100 900,100 1000,200 800,200" fill="#000000"/>
+                <polygon points="900,100 1100,100 1000,200 800,200" fill="#000000"/>
+                <!-- Row 2: Right stripes / -->
+                <polygon points="900,200 1100,200 1300,100 1100,100" fill="#000000"/>
+                <polygon points="1200,200 1400,200 1600,100 1400,100" fill="#000000"/>
+                <polygon points="1500,200 1700,200 1900,100 1700,100" fill="#000000"/>
+                <polygon points="1800,200 2000,200 2200,100 2000,100" fill="#000000"/>
+            </svg>
+        </div>
+        <div class="content-layer">
+            <a href="index.html" class="flex items-center"><img src="assets/logo.png" alt="The Verge OKC" class="h-16 md:h-40" style="margin-top: -10px; margin-bottom: -10px;"></a>
+            <ul class="nav-links">
+                <li><a href="about.html">About</a></li>
+                <li><a href="membership.html">Membership</a></li>
+                <li><a href="ecosystem.html">Ecosystem</a></li>
+                <li><a href="features-amenities.html">Features</a></li>
+                <li><a href="getting-started.html">Getting Started</a></li>
+                <li><a href="news-events.html">Events</a></li>
+                <li><a href="faqs.html">FAQs</a></li>
+                <li><a href="giving.html">Give</a></li>
+            </ul>
+        </div>
+    </header>
+    
+    <section class="pt-24 md:pt-40 pb-12 md:pb-20 px-4 md:px-6"><div class="container mx-auto text-center"><h1 class="text-6xl md:text-7xl font-bold mb-6 gradient-text" style="font-family:'Space Grotesk',sans-serif">CENTRALIZING OUR COMMUNITY'S<br>ENTREPRENEURIAL RESOURCES</h1><p class="text-xl text-offWhite max-w-3xl mx-auto">The Verge OKC connects our rising entrepreneurial community to the people and resources they need to progress their vision</p></div></section>
+    
+    <section class="py-12 md:py-20 px-4 md:px-6"><div class="container mx-auto max-w-4xl"><div class="glass p-6 md:p-12 rounded-3xl"><h2 class="text-xl md:text-4xl font-bold mb-8 gradient-text text-center" style="font-family:'Space Grotesk',sans-serif">A PLACE WHERE YOU CAN DO YOUR BEST WORK</h2><p class="text-lg text-offWhite leading-relaxed mb-6">The Verge OKC is the result of a collaborative effort between Flourish OKC, Inasmuch Foundation and Cortado Ventures that started back in early 2021.</p><p class="text-lg text-offWhite leading-relaxed mb-6">Through brainstorming and developing resources to support OKC's entrepreneurial community, we realized that it felt isolated and, at times, competitive – rather than connected and collaborative. We needed a way to bring our entrepreneurial community together to be more than the sum of their parts.</p><p class="text-lg text-offWhite leading-relaxed">As a nonprofit organization, we exist to serve, support, and champion Oklahoma City's diverse entrepreneurial community. We offer a centralized space for education, curated events, flexible workspaces, and an invaluable network of people and resources.</p></div></div></section>
+    
+    <section class="py-12 md:py-20 px-4 md:px-6"><div class="container mx-auto"><h2 class="text-2xl md:text-5xl font-bold text-center mb-10 md:mb-16 gradient-text" style="font-family:'Space Grotesk',sans-serif">OUR VALUES</h2><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8"><div class="glass p-5 md:p-8 rounded-3xl hover-lift text-center"><i class="fas fa-handshake text-4xl text-cyan mb-4"></i><h3 class="text-xl font-bold mb-3 text-cyan">We're a connector</h3><p class="text-offWhite">We exist to get our entrepreneurs to the right resources. Everyone in the ecosystem matters.</p></div><div class="glass p-5 md:p-8 rounded-3xl hover-lift text-center"><i class="fas fa-users text-4xl text-purple mb-4"></i><h3 class="text-xl font-bold mb-3 text-purple">Entrepreneurship is for everyone</h3></div><div class="glass p-5 md:p-8 rounded-3xl hover-lift text-center"><i class="fas fa-heart text-4xl text-pink mb-4"></i><h3 class="text-xl font-bold mb-3 text-pink">Work with purpose</h3></div><div class="glass p-5 md:p-8 rounded-3xl hover-lift text-center"><i class="fas fa-puzzle-piece text-4xl text-yellow mb-4"></i><h3 class="text-xl font-bold mb-3 text-yellow">Collaboration over competition</h3></div><div class="glass p-5 md:p-8 rounded-3xl hover-lift text-center"><i class="fas fa-ear-listen text-4xl text-cyan mb-4"></i><h3 class="text-xl font-bold mb-3 text-cyan">Bring a listening ear</h3></div><div class="glass p-5 md:p-8 rounded-3xl hover-lift text-center"><i class="fas fa-check-circle text-4xl text-purple mb-4"></i><h3 class="text-xl font-bold mb-3 text-purple">Honesty is key</h3></div></div></div></section>
+    
+    <!-- Team Photo -->
+    <section class="py-12 md:py-20 px-4 md:px-6">
+        <div class="container mx-auto max-w-5xl">
+            <h2 class="text-2xl md:text-5xl font-bold text-center mb-12 gradient-text" style="font-family:'Space Grotesk',sans-serif">THE VERGE TEAM</h2>
+            <div class="glass p-4 rounded-3xl overflow-hidden mb-10 md:mb-16">
+                <img src="assets/headshots/the%20full%20verge%20team.png" alt="The Full Verge Team" class="w-full rounded-2xl">
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="glass p-6 rounded-3xl hover-lift text-center">
+                    <img src="assets/headshots/Kristin%20garcia%20headshot.png" alt="Kristin Garcia" class="w-40 h-40 rounded-full mx-auto mb-4 object-cover border-4 border-cyan">
+                    <h3 class="text-xl font-bold mb-2 text-cyan">Kristin Garcia</h3>
+                    <p class="text-sm text-purple mb-3">Executive Director</p>
+                    <a href="https://www.linkedin.com/in/kristinmgarcia/" class="text-cyan hover:text-purple transition"><i class="fab fa-linkedin text-xl"></i></a>
+                </div>
+                <div class="glass p-6 rounded-3xl hover-lift text-center">
+                    <img src="assets/headshots/nathan%20friels%20head%20shot.png" alt="Nathan Friels" class="w-40 h-40 rounded-full mx-auto mb-4 object-cover border-4 border-purple">
+                    <h3 class="text-xl font-bold mb-2 text-purple">Nathan Friels</h3>
+                    <p class="text-sm text-cyan mb-3">Operations Director</p>
+                    <a href="https://www.linkedin.com/in/nathan-friels/" class="text-cyan hover:text-purple transition"><i class="fab fa-linkedin text-xl"></i></a>
+                </div>
+                <div class="glass p-6 rounded-3xl hover-lift text-center">
+                    <img src="assets/headshots/anna%20sheely%20head%20shot.png" alt="Anna Sheely" class="w-40 h-40 rounded-full mx-auto mb-4 object-cover border-4 border-yellow">
+                    <h3 class="text-xl font-bold mb-2 text-yellow">Anna Sheely</h3>
+                    <p class="text-sm text-cyan mb-3">Office Coordinator</p>
+                </div>
+            </div>
+            <div class="text-center mt-12">
+                <p class="text-lg text-offWhite">Contact: <a href="mailto:hello@vergeokc.com" class="text-cyan hover:text-purple transition">hello@vergeokc.com</a></p>
+            </div>
+        </div>
+    </section>
+    
+    <section class="py-12 md:py-20 px-4 md:px-6"><div class="container mx-auto"><h2 class="text-2xl md:text-5xl font-bold text-center mb-10 md:mb-16 gradient-text" style="font-family:'Space Grotesk',sans-serif">OUR BOARD</h2><div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto"><div class="glass p-5 md:p-8 rounded-3xl hover-lift"><h3 class="text-2xl font-bold mb-2 text-cyan">Nathaniel Harding</h3><p class="text-sm text-purple mb-2">Board President</p><p class="text-offWhite">Managing Partner, Cortado Ventures</p></div><div class="glass p-5 md:p-8 rounded-3xl hover-lift"><h3 class="text-2xl font-bold mb-2 text-purple">Tyler Tokarczyk</h3><p class="text-sm text-cyan mb-2">Board Treasurer</p><p class="text-offWhite">Senior Program Officer, Inasmuch Foundation</p></div><div class="glass p-5 md:p-8 rounded-3xl hover-lift"><h3 class="text-2xl font-bold mb-2 text-yellow">Allison Watkins</h3><p class="text-offWhite">Founder/CEO, Watkins-Conti Products, Inc.</p></div><div class="glass p-5 md:p-8 rounded-3xl hover-lift"><h3 class="text-2xl font-bold mb-2 text-pink">Dr. Tabatha Carr, ND</h3><p class="text-offWhite">Owner & Founder, Good Girl Chocolate</p></div></div></div></section>
+    
+    <footer class="py-12 px-6" style="background:#000;border-top:3px solid #f1b13e"><div class="container mx-auto"><div class="flex flex-col md:flex-row justify-between items-center"><div class="text-2xl font-bold mb-6 md:mb-0" style="font-family:'Space Grotesk',sans-serif;color:#f1b13e">THE VERGE OKC</div><div class="flex space-x-6"><a href="https://www.linkedin.com/company/vergeokc/" style="color:#f1b13e" class="hover:opacity-70 transition"><i class="fab fa-linkedin text-2xl"></i></a><a href="https://www.instagram.com/thevergeokc/" style="color:#f1b13e" class="hover:opacity-70 transition"><i class="fab fa-instagram text-2xl"></i></a><a href="https://www.facebook.com/thevergeokc" style="color:#f1b13e" class="hover:opacity-70 transition"><i class="fab fa-facebook text-2xl"></i></a><a href="https://twitter.com/thevergeokc" style="color:#f1b13e" class="hover:opacity-70 transition"><i class="fab fa-twitter text-2xl"></i></a></div></div><div class="text-center mt-8 text-sm" style="color:rgba(241,177,62,0.7)">M-F / 9a–5p | © 2024 The Verge OKC</div></div></footer>
+<script>
+let lastScrollTop=0;window.addEventListener('scroll',function(){const scrollTop=window.pageYOffset||document.documentElement.scrollTop;const navLinks=document.querySelector('.nav-links');if(scrollTop>100){navLinks.style.opacity='0';navLinks.style.pointerEvents='none'}else{navLinks.style.opacity='1';navLinks.style.pointerEvents='auto'}lastScrollTop=scrollTop});
+</script>
+</body>
+</html>
+
+

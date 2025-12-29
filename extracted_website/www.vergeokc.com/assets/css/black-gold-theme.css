@@ -1,0 +1,204 @@
+/* 
+   UNIVERSAL BLACK & GOLD THEME OVERRIDE
+   This file ensures ALL pages use black and gold colors
+   Place this AFTER all other CSS files to override everything
+*/
+
+/* RESET ALL COLORS TO BLACK AND GOLD THEME */
+* {
+    color: #FFFFFF !important;
+}
+
+/* BODY AND HTML */
+body, html {
+    background-color: #000000 !important;
+    color: #FFFFFF !important;
+}
+
+/* ALL SECTIONS AND CONTAINERS */
+section, div, main, article, aside, nav, header, footer {
+    background-color: inherit !important;
+}
+
+/* HEADERS */
+h1, h2, h3, h4, h5, h6 {
+    color: #FFFFFF !important;
+}
+
+/* PARAGRAPHS AND TEXT */
+p, span, li, td, th, label {
+    color: #FFFFFF !important;
+}
+
+/* LINKS */
+a {
+    color: #FFFFFF !important;
+}
+
+a:hover {
+    color: #FFD700 !important;
+}
+
+/* BUTTONS */
+.btn, button, input[type="submit"], input[type="button"] {
+    background-color: transparent !important;
+    border: 1px solid #FFD700 !important;
+    color: #FFD700 !important;
+}
+
+.btn:hover, button:hover, input[type="submit"]:hover, input[type="button"]:hover {
+    background-color: #FFD700 !important;
+    color: #000000 !important;
+}
+
+/* FORMS */
+input, textarea, select {
+    background-color: #000000 !important;
+    color: #FFFFFF !important;
+    border: 1px solid #FFD700 !important;
+}
+
+input:focus, textarea:focus, select:focus {
+    border-color: #FFD700 !important;
+    outline-color: #FFD700 !important;
+}
+
+/* NAVIGATION */
+.menu-item, nav a {
+    color: #FFFFFF !important;
+}
+
+.menu-item:hover, nav a:hover {
+    color: #FFD700 !important;
+}
+
+.menu-item::after, nav a::after {
+    background: #FFD700 !important;
+}
+
+/* BORDERS */
+hr, .border, [class*="border"] {
+    border-color: #FFD700 !important;
+}
+
+/* BACKGROUNDS - FORCE BLACK */
+.welcome, .location, .mission, .nums, .logos {
+    background-color: #000000 !important;
+}
+
+/* SPECIAL SECTIONS */
+.welcome {
+    background-color: #FFD700 !important;
+}
+
+.welcome h1, .welcome h2, .welcome h3, .welcome p, .welcome span {
+    color: #000000 !important;
+}
+
+/* ICONS AND SVG */
+svg {
+    fill: #FFD700 !important;
+}
+
+.social:hover svg, .icon:hover svg {
+    fill: #FFFFFF !important;
+}
+
+/* MODALS */
+.modal {
+    background-color: rgba(0, 0, 0, 0.9) !important;
+}
+
+.modal-window, .modal-content {
+    background-color: #000000 !important;
+    border: 2px solid #FFD700 !important;
+}
+
+/* SCROLLBARS */
+::-webkit-scrollbar-track {
+    background-color: #000000 !important;
+}
+
+::-webkit-scrollbar-thumb {
+    background-color: #FFD700 !important;
+}
+
+/* SWIPER/CAROUSEL ELEMENTS */
+.swiper-pagination-bullet {
+    background-color: #FFD700 !important;
+}
+
+.swiper-pagination-bullet-active {
+    background-color: #000000 !important;
+    border: 2px solid #FFD700 !important;
+}
+
+.swiper-button-prev, .swiper-button-next {
+    background-color: #FFD700 !important;
+    color: #000000 !important;
+}
+
+/* TABLES */
+table, th, td {
+    border-color: #FFD700 !important;
+    background-color: #000000 !important;
+}
+
+th {
+    background-color: #FFD700 !important;
+    color: #000000 !important;
+}
+
+/* CARDS AND BOXES */
+.card, .box, [class*="card"], [class*="box"] {
+    background-color: #000000 !important;
+    border-color: #FFD700 !important;
+}
+
+/* ALERTS AND MESSAGES */
+.alert, .message, .notification {
+    background-color: #000000 !important;
+    border-color: #FFD700 !important;
+    color: #FFFFFF !important;
+}
+
+/* MAILCHIMP AND FORMS */
+#mc_embed_signup {
+    background-color: #000000 !important;
+}
+
+#mc_embed_signup * {
+    color: #FFFFFF !important;
+}
+
+#mc_embed_signup input[type="email"] {
+    background-color: #000000 !important;
+    border: 1px solid #FFD700 !important;
+    color: #FFFFFF !important;
+}
+
+#mc_embed_signup input[type="submit"] {
+    background-color: #FFD700 !important;
+    color: #000000 !important;
+    border: none !important;
+}
+
+/* OVERRIDE ANY REMAINING COLORS */
+[style*="background"] {
+    background-color: #000000 !important;
+}
+
+[style*="color"] {
+    color: #FFFFFF !important;
+}
+
+/* ENSURE READABILITY */
+::selection {
+    background-color: #FFD700 !important;
+    color: #000000 !important;
+}
+
+::-moz-selection {
+    background-color: #FFD700 !important;
+    color: #000000 !important;
+}

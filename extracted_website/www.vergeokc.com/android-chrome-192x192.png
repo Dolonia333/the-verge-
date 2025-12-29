@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+	<!-- SEO -->
+								
+	<title>The Verge OKC - The Verge OKC</title>
+	<meta name="description" content="" />
+
+	<meta property="fb:app_id" content="">
+	<meta property="og:url" content="https://www.vergeokc.com/android-chrome-192x192.png" />
+	<meta property="og:type" content="website" />
+	<meta property="og:title" content="The Verge OKC - The Verge OKC" />
+	<meta property="og:image" content="" />
+	<meta property="og:image:width" content="1200" />
+	<meta property="og:image:height" content="630" />
+	<meta property="og:description" content="" />
+	<meta property="og:site_name" content="The Verge OKC" />
+	<meta property="og:locale" content="en" />
+	<meta property="og:locale:alternate" content="en" />
+	
+	<meta name="twitter:card" content="summary_large_image" />
+	<meta name="twitter:site" content="" />
+	<meta name="twitter:url" content="https://www.vergeokc.com/android-chrome-192x192.png" />
+	<meta name="twitter:title" content="The Verge OKC - The Verge OKC" />
+	<meta name="twitter:description" content="" />
+	<meta name="twitter:image" content="" />
+
+	
+	<link rel="home" href="https://www.vergeokc.com/" />
+	<link rel="canonical" href="https://www.vergeokc.com/android-chrome-192x192.png">
+
+	<!-- Favicon -->
+	<link rel="apple-touch-icon" sizes="180x180" href="https://www.vergeokc.com/assets/favicon/apple-touch-icon.png">
+	<link rel="icon" type="image/png" sizes="32x32" href="https://www.vergeokc.com/assets/favicon/favicon-32x32.png">
+	<link rel="icon" type="image/png" sizes="16x16" href="https://www.vergeokc.com/assets/favicon/favicon-16x16.png">
+	<link rel="manifest" href="https://www.vergeokc.com/assets/favicon/site.webmanifest">
+	<link rel="mask-icon" href="https://www.vergeokc.com/assets/favicon/safari-pinned-tab.svg" color="#5bbad5">
+	<meta name="msapplication-TileColor" content="#000000">
+	<meta name="theme-color" content="#ffffff">
+
+	<!-- Stylesheets -->
+	<link rel="stylesheet" href="https://www.vergeokc.com/assets/css/style.css">
+
+<link href="/assets/css/email.css?v=1752633155" rel="stylesheet"></head>
+
+<body>
+
+	<header>
+
+	<div class="top-line">
+				<a href="https://www.vergeokc.com/">
+			<svg class="logo"><use xlink:href="https://www.vergeokc.com/assets/icons/logo.svg#black"></use></svg>
+		</a>
+				<div class="header-right">
+			<div class="btn" onclick="window.open('https://verge.myflodesk.com/welcome', '_blank')">Join the Newsletter</div>
+			<svg><use xlink:href="https://www.vergeokc.com/assets/icons/sprite.svg#icon"></use></svg>
+		</div>
+		<div class="burger" id="burger">
+			<div class="burger-line"></div>
+			<div class="burger-line"></div>
+			<div class="burger-line"></div>
+		</div>
+	</div>
+
+	<nav class="bottom-line" id="nav">
+				<a href="https://www.vergeokc.com/about" class="menu-item ">About</a>
+				<a href="https://www.vergeokc.com/ecosystem" class="menu-item ">Ecosystem</a>
+				<a href="https://www.vergeokc.com/membership" class="menu-item ">Membership</a>
+				<a href="https://www.vergeokc.com/features-amenities" class="menu-item ">Features / Amenities / Events</a>
+				<a href="https://www.vergeokc.com/news-events" class="menu-item ">News &amp; Events</a>
+				<a href="https://www.vergeokc.com/getting-started" class="menu-item ">Getting Started</a>
+				<a href="https://www.vergeokc.com/faqs" class="menu-item ">FAQs</a>
+				<a href="https://www.vergeokc.com/giving" class="menu-item ">Giving / Impact</a>
+				<div class="btn menu-btn" onclick="window.open('https://verge.myflodesk.com/welcome', '_blank')">Join the Newsletter</div>
+		<svg class="menu-icon"><use xlink:href="https://www.vergeokc.com/assets/icons/sprite.svg#icon"></use></svg>
+	</nav>
+
+</header>
+	<main class="main">
+		
+
+
+
+
+<section class="email error">
+   <div class="email__top">
+      <div class="container">
+         <div class="email__vector">
+            404
+         </div>
+         <h1 class="email__title">Oops...<br>Page not found</h1>
+         <div class="email__text">Looks like this page doesn’t exist or was removed. 
+            We suggest you back to home.</div>
+         <a href="https://www.vergeokc.com/" class="email__btn btn btn-black">Back to Homepage</a>
+      </div>
+   </div>
+   
+</section>
+
+
+<script>
+	// WELCOME (HERO) SECTION BG COLOR
+	document.querySelector('header').style.backgroundColor = '#06fff2'
+	document.querySelector('.bottom-line').style.backgroundColor = '#06fff2'
+	document.addEventListener('DOMContentLoaded', function() {
+
+let metaThemeColor = document.querySelector('meta[name="theme-color"]');
+if (metaThemeColor) {
+      metaThemeColor.setAttribute('content', '#06fff2');
+}
+});
+</script>
+
+	</main>
+
+	<div class="modal">
+	<div class="modal-window">
+		<div class="modal-close">×</div>
+
+		<!-- Begin Mailchimp Signup Form -->
+		<link href="//cdn-images.mailchimp.com/embedcode/classic-071822.css" rel="stylesheet" type="text/css">
+		<style type="text/css">
+			#mc_embed_signup {
+				background: #fff;
+				clear: left;
+				font: 14px Helvetica, Arial, sans-serif;
+				width: 100%;
+			}
+
+			/* Add your own Mailchimp form style overrides in your site stylesheet or in this style block.
+		 We recommend moving this block and the preceding CSS link to the HEAD of your HTML file. */
+		</style>
+		<div id="mc_embed_signup">
+			<form
+				action="https://vergeokc.us14.list-manage.com/subscribe/post?u=cfeb503a3dd5b68744e4ea3fa&amp;id=c84a8ee6c7&amp;f_id=00a16be0f0"
+				method="post" id="mc-embedded-subscribe-form" name="mc-embedded-subscribe-form" class="validate"
+				target="_blank" novalidate>
+				<div id="mc_embed_signup_scroll">
+					<h2>Take your business to new heights with The Verge</h2>
+					<div class="indicates-required"><span class="asterisk">*</span> indicates required</div>
+					<div class="mc-field-group">
+						<label for="mce-EMAIL">Email Address <span class="asterisk">*</span>
+						</label>
+						<input type="email" value="" name="EMAIL" class="required email" id="mce-EMAIL" required>
+						<span id="mce-EMAIL-HELPERTEXT" class="helper_text"></span>
+					</div>
+					<div class="mc-field-group">
+						<label for="mce-FNAME">First Name </label>
+						<input type="text" value="" name="FNAME" class="" id="mce-FNAME">
+						<span id="mce-FNAME-HELPERTEXT" class="helper_text"></span>
+					</div>
+					<div class="mc-field-group">
+						<label for="mce-LNAME">Last Name </label>
+						<input type="text" value="" name="LNAME" class="" id="mce-LNAME">
+						<span id="mce-LNAME-HELPERTEXT" class="helper_text"></span>
+					</div>
+					<div id="mce-responses" class="clear foot">
+						<div class="response" id="mce-error-response" style="display:none"></div>
+						<div class="response" id="mce-success-response" style="display:none"></div>
+					</div>
+					<!-- real people should not fill this in and expect good things - do not remove this or risk form bot signups-->
+					<div style="position: absolute; left: -5000px;" aria-hidden="true"><input type="text"
+							name="b_cfeb503a3dd5b68744e4ea3fa_c84a8ee6c7" tabindex="-1" value=""></div>
+					<div class="optionalParent">
+						<div class="clear foot">
+							<input type="submit" value="Subscribe" name="subscribe" id="mc-embedded-subscribe" class="button">
+							<p class="brandingLogo"><a href="http://eepurl.com/ijil41"
+									title="Mailchimp - email marketing made easy and fun"><img
+										src="https://eep.io/mc-cdn-images/template_images/branding_logo_text_dark_dtp.svg"></a>
+							</p>
+						</div>
+					</div>
+				</div>
+			</form>
+		</div>
+		<script type='text/javascript' src='//s3.amazonaws.com/downloads.mailchimp.com/js/mc-validate.js'></script>
+		<script
+			type='text/javascript'>(function ($) { window.fnames = new Array(); window.ftypes = new Array(); fnames[0] = 'EMAIL'; ftypes[0] = 'email'; fnames[1] = 'FNAME'; ftypes[1] = 'text'; fnames[2] = 'LNAME'; ftypes[2] = 'text'; fnames[3] = 'ADDRESS'; ftypes[3] = 'address'; fnames[4] = 'PHONE'; ftypes[4] = 'phone'; fnames[5] = 'BIRTHDAY'; ftypes[5] = 'birthday'; }(jQuery)); var $mcj = jQuery.noConflict(true);</script>
+		<!--End mc_embed_signup-->
+
+	</div>
+</div>
+
+<footer class="section">
+	<div class="footer">
+
+		<div class="foo-top">
+			<div class="foo-col">
+				<div class="foo-block">
+					<a class="link" href="https://maps.app.goo.gl/tQniDtqXgbX9UXjs6" target="_blank">600 N. Robinson Ave, #500 Oklahoma City, OK 73102</a>
+				</div>
+				<div class="foo-block">
+					<a class="link" href="tel:(405) 362-0756">(405) 362-0756</a>
+					<a class="link" href="mailto:Hello@VergeOKC.com">Hello@VergeOKC.com</a>
+				</div>
+				<div class="foo-block">
+					M-F / 9a–5p
+				</div>
+			</div>
+			<div class="foo-col-right">
+				<div class="social-networks">
+					<a href="https://www.linkedin.com/company/vergeokc/" target="_blank">
+						<svg class="social">
+							<use xlink:href="https://www.vergeokc.com/assets/icons/social.svg#linkedin"></use>
+						</svg>
+					</a>
+					<a href="https://www.instagram.com/thevergeokc/" target="_blank">
+						<svg class="social">
+							<use xlink:href="https://www.vergeokc.com/assets/icons/social.svg#insta"></use>
+						</svg>
+					</a>
+					<a href="https://www.facebook.com/thevergeokc" target="_blank">
+						<svg class="social">
+							<use xlink:href="https://www.vergeokc.com/assets/icons/social.svg#fb"></use>
+						</svg>
+					</a>
+					<a href="https://twitter.com/thevergeokc" target="_blank">
+						<svg class="social">
+							<use xlink:href="https://www.vergeokc.com/assets/icons/social.svg#x"></use>
+						</svg>
+					</a>
+				</div>
+				Where ideas take flight
+			</div>
+		</div>
+
+		<div class="foo-bottom">
+			<svg class="foo-icon">
+				<use xlink:href="https://www.vergeokc.com/assets/icons/sprite.svg#icon"></use>
+			</svg>
+			<svg class="logo-white">
+				<use xlink:href="https://www.vergeokc.com/assets/icons/logo.svg#white"></use>
+			</svg>
+		</div>
+
+	</div>
+
+	<svg class="foo-logo-icon">
+		<use xlink:href="https://www.vergeokc.com/assets/icons/sprite.svg#icon"></use>
+	</svg>
+</footer>	
+	<script src="https://www.vergeokc.com/assets/js/libs/swiper.js"></script>
+	<script src="https://www.vergeokc.com/assets/js/main.js"></script>
+
+</body>
+</html>

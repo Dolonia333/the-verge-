@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO -->
+    <title>{{PAGE_TITLE}} - The Verge OKC</title>
+    <meta name="description" content="{{PAGE_DESCRIPTION}}" />
+
+    <meta property="og:url" content="https://www.vergeokc.com/{{PAGE_URL}}" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="{{PAGE_TITLE}} - The Verge OKC" />
+    <meta property="og:description" content="{{PAGE_DESCRIPTION}}" />
+    <meta property="og:site_name" content="The Verge OKC" />
+
+    <!-- Favicon -->
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon/favicon-16x16.png">
+    <meta name="msapplication-TileColor" content="#000000">
+    <meta name="theme-color" content="#FFD700">
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link href="assets/css/libs/swiper.css" rel="stylesheet">
+    
+    <!-- MASTER BLACK & GOLD THEME OVERRIDE - ALWAYS INCLUDE THIS LAST -->
+
+</head>
+
+<body>
+    <header>
+        <div class="top-line">
+            <svg class="logo">
+                <text x="10" y="35" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#FFD700">THE VERGE OKC</text>
+            </svg>
+            
+            <div class="header-right">
+                <div class="btn" onclick="window.open('https://verge.myflodesk.com/welcome', '_blank')">Join the Newsletter</div>
+            </div>
+            
+            <div class="burger" id="burger">
+                <div class="burger-line"></div>
+                <div class="burger-line"></div>
+                <div class="burger-line"></div>
+            </div>
+        </div>
+        
+        <nav class="bottom-line" id="nav">
+            <a href="index.html" class="menu-item">Home</a>
+            <a href="about.html" class="menu-item">About</a>
+            <a href="ecosystem.html" class="menu-item">Ecosystem</a>
+            <a href="membership.html" class="menu-item">Membership</a>
+            <a href="features.html" class="menu-item">Features / Amenities / Events</a>
+            <a href="news.html" class="menu-item">News & Events</a>
+            <a href="getting-started.html" class="menu-item">Getting Started</a>
+            <a href="faqs.html" class="menu-item">FAQs</a>
+            <a href="giving.html" class="menu-item">Giving / Impact</a>
+            <div class="btn menu-btn" onclick="window.open('https://verge.myflodesk.com/welcome', '_blank')">Join the Newsletter</div>
+        </nav>
+    </header>
+
+    <main class="main">
+        <!-- PAGE CONTENT GOES HERE -->
+        <section class="section welcome">
+            <div class="container">
+                <h1 class="welcome__title">{{PAGE_TITLE}}</h1>
+                <p>{{PAGE_CONTENT}}</p>
+            </div>
+        </section>
+        
+        <!-- Add more sections as needed -->
+    </main>
+
+    <footer>
+        <div class="footer">
+            <div class="foo-top">
+                <div class="foo-col">
+                    <div class="foo-block">
+                        <h3>The Verge OKC</h3>
+                        <p>Experience our premium black and gold edition.</p>
+                    </div>
+                </div>
+                
+                <div class="foo-col-right">
+                    <div class="navigation-links">
+                        <a href="index.html" class="link">Home</a>
+                        <a href="about.html" class="link">About</a>
+                        <a href="giving.html" class="link">Giving</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="foo-bottom">
+                <p>&copy; 2025 The Verge OKC - Black & Gold Edition</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Force black and gold theme on load
+        document.addEventListener('DOMContentLoaded', function() {
+            // Override any inline styles that might conflict
+            document.querySelector('header').style.backgroundColor = '#000000';
+            document.querySelector('.bottom-line').style.backgroundColor = '#000000';
+            document.body.style.backgroundColor = '#000000';
+            document.body.style.color = '#FFFFFF';
+            
+            // Add mobile menu functionality
+            const burger = document.getElementById('burger');
+            const nav = document.getElementById('nav');
+            
+            if (burger && nav) {
+                burger.addEventListener('click', function() {
+                    nav.classList.toggle('is-open');
+                });
+            }
+        });
+    </script>
+</body>
+
+</html>
+

@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQs - The Verge OKC</title>
+    <meta name="description" content="Frequently Asked Questions about The Verge OKC" />
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link href="assets/css/fundraising.css" rel="stylesheet">
+        
+        /* SVG icons */
+        svg {
+            fill: #FFD700 !important;
+        }
+        
+        /* FAQ specific styles */
+        .faq-item {
+            border-bottom: 1px solid #FFD700;
+            padding: 30px 0;
+        }
+        
+        .faq-question {
+            font-size: 24px;
+            font-weight: bold;
+            color: #FFD700 !important;
+            margin-bottom: 15px;
+        }
+        
+        .faq-answer {
+            font-size: 18px;
+            line-height: 1.6;
+            color: #FFFFFF !important;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="top-line">
+            <a href="index.html">
+                <div class="logo" style="width: 278px; height: 54px; background: #FFD700; color: #000000; display: flex; align-items: center; justify-content: center; font-weight: bold;">THE VERGE OKC</div>
+            </a>
+
+            <div class="header-right">
+                <div class="btn" onclick="window.open('https://verge.myflodesk.com/welcome', '_blank')">Join the Newsletter</div>
+            </div>
+
+            <div class="burger" id="burger">
+                <div class="burger-line"></div>
+                <div class="burger-line"></div>
+                <div class="burger-line"></div>
+            </div>
+        </div>
+
+        <nav class="bottom-line" id="nav">
+            <a href="about.html" class="menu-item">About</a>
+            <a href="ecosystem.html" class="menu-item">Ecosystem</a>
+            <a href="membership.html" class="menu-item">Membership</a>
+            <a href="features-amenities.html" class="menu-item">Features / Amenities / Events</a>
+            <a href="news-events.html" class="menu-item">News &amp; Events</a>
+            <a href="getting-started.html" class="menu-item">Getting Started</a>
+            <a href="faqs.html" class="menu-item is-active">FAQs</a>
+            <a href="giving.html" class="menu-item">Giving / Impact</a>
+        </nav>
+    </header>
+
+    <main class="main">
+        <section class="hero">
+            <div class="container">
+                <h1 style="font-size: 70px; line-height: 1.1; margin-bottom: 30px;">Frequently Asked Questions</h1>
+                <p style="font-size: 24px; line-height: 1.4;">Get answers to common questions about The Verge OKC</p>
+            </div>
+        </section>
+
+        <section class="faq-section">
+            <div class="container">
+                <div class="faq-item">
+                    <div class="faq-question">What is The Verge OKC?</div>
+                    <div class="faq-answer">The Verge OKC is Oklahoma City's premier innovation hub and coworking space, designed to foster entrepreneurship, collaboration, and technological advancement in the heart of Oklahoma.</div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">How can I become a member?</div>
+                    <div class="faq-answer">We offer various membership levels to suit different needs. You can apply for membership through our website or visit our facility for a tour. Our team will help you find the membership option that best fits your goals.</div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">What amenities are available?</div>
+                    <div class="faq-answer">The Verge OKC features state-of-the-art facilities including modern workspaces, meeting rooms, event spaces, high-speed internet, printing services, kitchen facilities, and networking opportunities.</div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">Do you offer events and programming?</div>
+                    <div class="faq-answer">Yes! We regularly host workshops, networking events, speaker series, and educational programs designed to support entrepreneurs and innovators at all stages of their journey.</div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">How can I support The Verge OKC?</div>
+                    <div class="faq-answer">There are many ways to support our mission, including becoming a member, attending our events, partnering with us, or making a donation. Visit our Giving/Impact page to learn more about how you can contribute to Oklahoma's innovation ecosystem.</div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">Where are you located?</div>
+                    <div class="faq-answer">The Verge OKC is strategically located in Oklahoma City's innovation district, providing easy access to downtown amenities while fostering a collaborative environment for technology and entrepreneurship.</div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer">
+            <div class="container">
+                <div class="foo-top">
+                    <div class="foo-col">
+                        <div class="foo-block">
+                            <div style="font-size: 32px; color: #FFD700; margin-bottom: 20px;">THE VERGE OKC</div>
+                            <p>Building Oklahoma's innovation ecosystem through collaboration, entrepreneurship, and community.</p>
+                        </div>
+                    </div>
+                    <div class="foo-col-right">
+                        <div class="link" style="color: #FFFFFF;">Contact Us</div>
+                        <div class="link" style="color: #FFFFFF;">Newsletter</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Force black header
+        document.addEventListener('DOMContentLoaded', function() {
+            document.querySelector('header').style.backgroundColor = '#000000';
+            document.querySelector('.bottom-line').style.backgroundColor = '#000000';
+        });
+    </script>
+</body>
+</html>
+

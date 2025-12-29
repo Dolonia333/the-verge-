@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>Membership - The Verge OKC</title>
+<script src="https://cdn.tailwindcss.com"></script><script>tailwind.config={theme:{extend:{colors:{dark:'#222222',cyan:'#06fff2',purple:'#79698c',yellow:'#f1b13e',pink:'#ffb8b8',offWhite:'#d5cdcb'}}}}</script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;900&family=Roboto+Condensed:wght@700&family=Space+Grotesk:wght@300;400;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>*{margin:0;padding:0;box-sizing:border-box}body{font-family:'Inter',sans-serif;background:#f1b13e;color:#222;overflow-x:hidden}.font-bold,b,strong,h1,h2,h3,h4,h5,h6{font-family:'Roboto Condensed',sans-serif!important;font-weight:700!important}.glass{background:rgba(255,255,255,.03);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.08)}.glow-cyan{box-shadow:0 0 20px rgba(6,255,242,.3)}.gradient-text{background:linear-gradient(135deg,#06fff2 0%,#79698c 50%,#f1b13e 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}.hover-lift{transition:transform .3s ease}.hover-lift:hover{transform:translateY(-5px)}
+    .verge-top-bar { position: fixed; top: 0; left: 0; width: 100%; height: 100px; overflow: hidden; background-color: #000; z-index: 50; margin: 0; padding: 0; }
+    .pattern-layer { position: absolute; inset: 0; background-color: #000; z-index: 0; }
+    .content-layer { position: relative; z-index: 2; height: 100%; max-width: 1400px; margin: 0 auto; padding: 0 40px; display: flex; align-items: center; justify-content: space-between; }
+    .nav-links { display: flex; gap: 25px; list-style: none; margin: 0; padding: 0; transition: opacity 0.3s ease; }
+    .nav-links a { color: white; text-decoration: none; font-size: 17px; font-weight: 500; white-space: nowrap; text-shadow: 0 2px 5px rgba(0,0,0,0.9); transition: opacity 0.2s ease; }
+    .nav-links a:hover { opacity: 0.7; text-decoration: underline; }
+    /* Hamburger Menu */
+        .hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; padding: 10px; z-index: 60; }
+        .hamburger span { display: block; width: 25px; height: 3px; background: #00FFFF; border-radius: 2px; transition: all 0.3s ease; }
+        .hamburger.active span:nth-child(1) { transform: rotate(45deg) translate(5px, 6px); }
+        .hamburger.active span:nth-child(2) { opacity: 0; }
+        .hamburger.active span:nth-child(3) { transform: rotate(-45deg) translate(5px, -6px); }
+        /* Mobile Menu */
+        .mobile-menu { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100vh; background: rgba(0,0,0,0.95); z-index: 55; flex-direction: column; justify-content: center; align-items: center; gap: 20px; }
+        .mobile-menu.active { display: flex; }
+        .mobile-menu a { color: white; text-decoration: none; font-size: 24px; font-weight: 500; padding: 10px 20px; transition: color 0.3s ease; }
+        .mobile-menu a:hover { color: #00FFFF; }
+        /* Mobile Responsive */
+        @media (max-width: 900px) { .nav-links { display: none; } .hamburger { display: flex; } .verge-top-bar { height: 70px; } .content-layer { padding: 0 15px; } }
+        @media (max-width: 640px) { .verge-top-bar { height: 60px; } }
+    </style>
+</head>
+<body>
+        <header class="verge-top-bar">
+                                                                                <div class="pattern-layer">
+            <svg viewBox="0 0 1920 200" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="1920" height="200" fill="#000000"/>
+                <!-- Row 1: Left stripes \ -->
+                <polygon points="-200,0 0,0 200,100 0,100" fill="#00FFFF"/>
+                <polygon points="100,0 300,0 500,100 300,100" fill="#00FFFF"/>
+                <polygon points="400,0 600,0 800,100 600,100" fill="#00FFFF"/>
+                <!-- Row 1: V shape -->
+                <polygon points="700,0 900,0 1000,100 800,100" fill="#00FFFF"/>
+                <polygon points="900,0 1100,0 1000,100 800,100" fill="#00FFFF"/>
+                <!-- Row 1: Right stripes / -->
+                <polygon points="900,100 1100,100 1300,0 1100,0" fill="#00FFFF"/>
+                <polygon points="1200,100 1400,100 1600,0 1400,0" fill="#00FFFF"/>
+                <polygon points="1500,100 1700,100 1900,0 1700,0" fill="#00FFFF"/>
+                <polygon points="1800,100 2000,100 2200,0 2000,0" fill="#00FFFF"/>
+                <!-- Row 2: Left stripes \ -->
+                <polygon points="-200,100 0,100 200,200 0,200" fill="#00FFFF"/>
+                <polygon points="100,100 300,100 500,200 300,200" fill="#00FFFF"/>
+                <polygon points="400,100 600,100 800,200 600,200" fill="#00FFFF"/>
+                <!-- Row 2: V shape -->
+                <polygon points="700,100 900,100 1000,200 800,200" fill="#00FFFF"/>
+                <polygon points="900,100 1100,100 1000,200 800,200" fill="#00FFFF"/>
+                <!-- Row 2: Right stripes / -->
+                <polygon points="900,200 1100,200 1300,100 1100,100" fill="#00FFFF"/>
+                <polygon points="1200,200 1400,200 1600,100 1400,100" fill="#00FFFF"/>
+                <polygon points="1500,200 1700,200 1900,100 1700,100" fill="#00FFFF"/>
+                <polygon points="1800,200 2000,200 2200,100 2000,100" fill="#00FFFF"/>
+            </svg>
+        </div>
+        <div class="content-layer">
+            <a href="index.html" class="flex items-center"><img src="assets/logo.png" alt="The Verge OKC" class="h-16 md:h-40" style="margin-top: -10px; margin-bottom: -10px;"></a>
+            <ul class="nav-links">
+                <li><a href="about.html">About</a></li>
+                <li><a href="membership.html">Membership</a></li>
+                <li><a href="ecosystem.html">Ecosystem</a></li>
+                <li><a href="features-amenities.html">Features</a></li>
+                <li><a href="getting-started.html">Getting Started</a></li>
+                <li><a href="news-events.html">Events</a></li>
+                <li><a href="faqs.html">FAQs</a></li>
+                <li><a href="giving.html">Give</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+    
+    <!-- Mobile Menu -->
+    <nav class="mobile-menu" id="mobile-menu">
+        <a href="about.html">About</a>
+        <a href="membership.html">Membership</a>
+        <a href="ecosystem.html">Ecosystem</a>
+        <a href="features-amenities.html">Features</a>
+        <a href="getting-started.html">Getting Started</a>
+        <a href="news-events.html">Events</a>
+        <a href="faqs.html">FAQs</a>
+        <a href="giving.html">Give</a>
+    </nav>
+
+<section class="pt-24 md:pt-32 pb-12 md:pb-20 px-4 md:px-6"><div class="container mx-auto text-center"><h1 class="text-3xl md:text-6xl font-bold mb-6 gradient-text" style="font-family:'Space Grotesk',sans-serif">INTERESTED IN BECOMING A MEMBER?</h1><p class="text-xl text-offWhite max-w-3xl mx-auto">The Verge community connects you to resources to develop skills, grow your network, and support your business goals.</p></div></section>
+
+<section class="py-20 px-6 bg-dark"><div class="container mx-auto"><h2 class="text-2xl md:text-5xl font-bold text-center mb-10 md:mb-16 gradient-text" style="font-family:'Space Grotesk',sans-serif">MEMBERSHIP TIERS</h2><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<div class="bg-gradient-to-br from-dark to-gray-900 p-5 md:p-8 rounded-3xl hover-lift border border-cyan/30 shadow-lg shadow-cyan/10"><div class="text-center mb-6"><div class="text-cyan text-2xl md:text-5xl font-bold mb-2">$20</div><div class="text-offWhite text-sm">Single Day Pass</div></div><div class="space-y-3 text-offWhite"><p><i class="fas fa-check text-cyan mr-2"></i>9am-5pm M-F</p><p><i class="fas fa-check text-cyan mr-2"></i>Flexible daily access</p></div><a href="https://connect.intuit.com/pay/VergeDayPass/" class="mt-6 block text-center bg-cyan text-dark font-bold py-3 rounded-full hover-lift">Purchase Now</a></div>
+
+<div class="bg-gradient-to-br from-dark to-gray-900 p-5 md:p-8 rounded-3xl hover-lift border-2 border-cyan shadow-lg shadow-cyan/20"><div class="text-center mb-6"><div class="text-purple text-2xl md:text-5xl font-bold mb-2">$800</div><div class="text-offWhite text-sm">Annual / Year</div></div><h3 class="text-2xl font-bold text-cyan mb-4 text-center">START</h3><div class="space-y-3 text-offWhite"><p><i class="fas fa-check text-cyan mr-2"></i>1-2 Days/Week</p><p><i class="fas fa-check text-cyan mr-2"></i>9am-5pm M-F</p><p><i class="fas fa-check text-cyan mr-2"></i>Mentor Network Access</p><p><i class="fas fa-check text-cyan mr-2"></i>2 hrs monthly conf room</p></div></div>
+
+<div class="bg-gradient-to-br from-dark to-gray-900 p-5 md:p-8 rounded-3xl hover-lift border-2 border-purple shadow-lg shadow-purple/20"><div class="text-center mb-6"><div class="text-yellow text-2xl md:text-5xl font-bold mb-2">$200</div><div class="text-offWhite text-sm">Monthly</div></div><h3 class="text-2xl font-bold text-purple mb-4 text-center">ASCEND</h3><div class="space-y-3 text-offWhite"><p><i class="fas fa-check text-purple mr-2"></i>Daily Access</p><p><i class="fas fa-check text-purple mr-2"></i>9am-5pm M-F</p><p><i class="fas fa-check text-purple mr-2"></i>Member-Only Events</p><p><i class="fas fa-check text-purple mr-2"></i>2 hrs monthly conf room</p></div></div>
+
+<div class="bg-gradient-to-br from-dark to-gray-900 p-5 md:p-8 rounded-3xl hover-lift border-2 border-yellow shadow-lg shadow-yellow/20"><div class="text-center mb-6"><div class="text-pink text-2xl md:text-5xl font-bold mb-2">$300-400</div><div class="text-offWhite text-sm">Monthly</div></div><h3 class="text-2xl font-bold text-yellow mb-4 text-center">SOAR</h3><div class="space-y-3 text-offWhite"><p><i class="fas fa-check text-yellow mr-2"></i>Reserved Desk</p><p><i class="fas fa-check text-yellow mr-2"></i>24/7 Access</p><p><i class="fas fa-check text-yellow mr-2"></i>Small storage</p><p><i class="fas fa-check text-yellow mr-2"></i>3 hrs monthly conf room</p></div></div>
+
+<div class="bg-gradient-to-br from-dark to-gray-900 p-5 md:p-8 rounded-3xl hover-lift md:col-span-2 border border-cyan/30 shadow-lg shadow-cyan/10"><div class="text-center mb-6"><div class="text-cyan text-2xl md:text-5xl font-bold mb-2">Varies</div><div class="text-offWhite text-sm">Private Office</div></div><div class="space-y-3 text-offWhite"><p><i class="fas fa-check text-cyan mr-2"></i>24/7 Access</p><p><i class="fas fa-check text-cyan mr-2"></i>1-7 sit-to-stand desks</p><p><i class="fas fa-check text-cyan mr-2"></i>Glass whiteboard</p><p><i class="fas fa-check text-cyan mr-2"></i>4 hrs monthly conf room</p><p class="text-sm">Contact: <a href="mailto:nathan@vergeokc.com" class="text-cyan">nathan@vergeokc.com</a></p></div></div>
+</div></div></section>
+
+<section class="py-20 px-6 bg-dark"><div class="container mx-auto"><h2 class="text-xl md:text-4xl font-bold text-center mb-12 gradient-text" style="font-family:'Space Grotesk',sans-serif">WHAT MEMBERS SAY</h2><div class="grid grid-cols-1 md:grid-cols-2 gap-8"><div class="glass p-5 md:p-8 rounded-3xl"><p class="text-offWhite mb-4 italic">"The Verge is where you go if you want to be around real movers and shakers—people who are thinking differently, building boldly, and quietly shaping the future of Oklahoma."</p><p class="text-cyan font-bold">— Naoma Serna-Zahn, Founder, Nuevo Studio</p></div><div class="glass p-5 md:p-8 rounded-3xl"><p class="text-offWhite mb-4 italic">"We were stuck in a slow sales cycle… Then the CEO of another company down the hall knocked on our door and shared the sales framework that worked for him."</p><p class="text-purple font-bold">— Blake Bixler, CEO, Senslytics</p></div><div class="glass p-5 md:p-8 rounded-3xl"><p class="text-offWhite mb-4 italic">"The Verge is the hub of entrepreneurship in OKC—everyone flows through it. The elevator lobby is where the best networking in Oklahoma City is happening."</p><p class="text-yellow font-bold">— Brent Bushey, CEO, Fuel OKC</p></div><div class="glass p-5 md:p-8 rounded-3xl"><p class="text-offWhite mb-4 italic">"When you walk into The Verge and see the energy, the movement, the people flowing in and out—you realize Oklahoma City is much further along than most outsiders would ever imagine."</p><p class="text-pink font-bold">— Jason Emery, Founder, Artisan Genius</p></div></div></div></section>
+
+<section class="py-20 px-6 bg-dark"><div class="container mx-auto max-w-3xl"><div class="glass p-6 md:p-12 rounded-3xl"><h2 class="text-xl md:text-4xl font-bold text-center mb-8 gradient-text" style="font-family:'Space Grotesk',sans-serif">APPLY NOW</h2><form class="space-y-6"><div class="grid grid-cols-1 md:grid-cols-2 gap-6"><input type="text" placeholder="Name" class="w-full bg-dark/50 border border-cyan/30 rounded-lg px-4 py-3 text-offWhite focus:outline-none focus:border-cyan"><input type="email" placeholder="Email" class="w-full bg-dark/50 border border-cyan/30 rounded-lg px-4 py-3 text-offWhite focus:outline-none focus:border-cyan"></div><input type="text" placeholder="Business/Industry" class="w-full bg-dark/50 border border-cyan/30 rounded-lg px-4 py-3 text-offWhite focus:outline-none focus:border-cyan"><select class="w-full bg-dark/50 border border-cyan/30 rounded-lg px-4 py-3 text-offWhite focus:outline-none focus:border-cyan"><option>Select Membership Type</option><option>Day Pass</option><option>Annual</option><option>Monthly</option><option>Reserved Desk</option><option>Private Office</option></select><textarea rows="4" placeholder="Tell us about your business goals" class="w-full bg-dark/50 border border-cyan/30 rounded-lg px-4 py-3 text-offWhite focus:outline-none focus:border-cyan"></textarea><button type="submit" class="w-full bg-cyan text-dark font-bold py-4 rounded-full hover-lift">Submit Application</button></form></div></div></section>
+
+<footer class="py-12 px-6 border-t border-cyan/20 bg-dark text-offWhite"><div class="container mx-auto"><div class="flex flex-col md:flex-row justify-between items-center"><div class="text-2xl font-bold gradient-text mb-6 md:mb-0" style="font-family:'Space Grotesk',sans-serif">THE VERGE OKC</div><div class="flex space-x-6"><a href="https://www.linkedin.com/company/vergeokc/" class="text-cyan hover:text-purple transition"><i class="fab fa-linkedin text-2xl"></i></a><a href="https://www.instagram.com/thevergeokc/" class="text-cyan hover:text-purple transition"><i class="fab fa-instagram text-2xl"></i></a><a href="https://www.facebook.com/thevergeokc" class="text-cyan hover:text-purple transition"><i class="fab fa-facebook text-2xl"></i></a><a href="https://twitter.com/thevergeokc" class="text-cyan hover:text-purple transition"><i class="fab fa-twitter text-2xl"></i></a></div></div><div class="text-center mt-8 text-sm text-offWhite/60">M-F / 9a–5p | © 2024 The Verge OKC</div></div></footer>
+
+<script>
+const nav=document.querySelector('nav');let lastScrollTop=0;window.addEventListener('scroll',function(){const scrollTop=window.pageYOffset||document.documentElement.scrollTop;const navLinks=document.querySelector('.nav-links');if(scrollTop>100){navLinks.style.opacity='0';navLinks.style.pointerEvents='none'}else{navLinks.style.opacity='1';navLinks.style.pointerEvents='auto'}lastScrollTop=scrollTop});
+// Hamburger menu toggle
+        const hamburger = document.getElementById('hamburger');
+        const mobileMenu = document.getElementById('mobile-menu');
+        if(hamburger && mobileMenu) {
+            hamburger.addEventListener('click', function() {
+                hamburger.classList.toggle('active');
+                mobileMenu.classList.toggle('active');
+                document.body.style.overflow = mobileMenu.classList.contains('active') ? 'hidden' : '';
+            });
+            mobileMenu.querySelectorAll('a').forEach(link => {
+                link.addEventListener('click', () => {
+                    hamburger.classList.remove('active');
+                    mobileMenu.classList.remove('active');
+                    document.body.style.overflow = '';
+                });
+            });
+        }
+</script>
+</body></html>
+
+
+

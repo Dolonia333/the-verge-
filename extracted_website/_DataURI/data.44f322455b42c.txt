@@ -1,0 +1,1 @@
+chrome-extension://cgbeoilpeagnpjjhfoomncafmnebikmb/assets/index.ts-loader.js

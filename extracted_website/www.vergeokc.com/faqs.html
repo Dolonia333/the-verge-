@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>FAQs - The Verge OKC</title>
+<script src="https://cdn.tailwindcss.com"></script><script>tailwind.config={theme:{extend:{colors:{dark:'#222222',cyan:'#06fff2',purple:'#79698c',yellow:'#f1b13e',pink:'#ffb8b8',offWhite:'#d5cdcb'}}}}</script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;900&family=Roboto+Condensed:wght@700&family=Space+Grotesk:wght@300;400;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>*{margin:0;padding:0;box-sizing:border-box}body{font-family:'Inter',sans-serif;background:#222;color:#d5cdcb;overflow-x:hidden}.font-bold,b,strong,h1,h2,h3,h4,h5,h6{font-family:'Roboto Condensed',sans-serif!important;font-weight:700!important}.glass{background:rgba(255,255,255,.03);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.08)}.glow-cyan{box-shadow:0 0 20px rgba(6,255,242,.3)}.gradient-text{background:linear-gradient(135deg,#06fff2 0%,#79698c 50%,#f1b13e 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}.hover-lift{transition:transform .3s ease}.hover-lift:hover{transform:translateY(-5px)}
+    .verge-top-bar { position: fixed; top: 0; left: 0; width: 100%; height: 100px; overflow: hidden; background-color: #000; z-index: 50; margin: 0; padding: 0; }
+    .pattern-layer { position: absolute; inset: 0; background-color: #000; z-index: 0; }
+    .content-layer { position: relative; z-index: 2; height: 100%; max-width: 1400px; margin: 0 auto; padding: 0 40px; display: flex; align-items: center; justify-content: space-between; }
+    .nav-links { display: flex; gap: 25px; list-style: none; margin: 0; padding: 0; transition: opacity 0.3s ease; }
+    .nav-links a { color: white; text-decoration: none; font-size: 17px; font-weight: 500; white-space: nowrap; text-shadow: 0 2px 5px rgba(0,0,0,0.9); transition: opacity 0.2s ease; }
+    .nav-links a:hover { opacity: 0.7; text-decoration: underline; }
+    /* Hamburger Menu */
+        .hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; padding: 10px; z-index: 60; }
+        .hamburger span { display: block; width: 25px; height: 3px; background: #00FFFF; border-radius: 2px; transition: all 0.3s ease; }
+        .hamburger.active span:nth-child(1) { transform: rotate(45deg) translate(5px, 6px); }
+        .hamburger.active span:nth-child(2) { opacity: 0; }
+        .hamburger.active span:nth-child(3) { transform: rotate(-45deg) translate(5px, -6px); }
+        /* Mobile Menu */
+        .mobile-menu { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100vh; background: rgba(0,0,0,0.95); z-index: 55; flex-direction: column; justify-content: center; align-items: center; gap: 20px; }
+        .mobile-menu.active { display: flex; }
+        .mobile-menu a { color: white; text-decoration: none; font-size: 24px; font-weight: 500; padding: 10px 20px; transition: color 0.3s ease; }
+        .mobile-menu a:hover { color: #00FFFF; }
+        /* Mobile Responsive */
+        @media (max-width: 900px) { .nav-links { display: none; } .hamburger { display: flex; } .verge-top-bar { height: 70px; } .content-layer { padding: 0 15px; } }
+        @media (max-width: 640px) { .verge-top-bar { height: 60px; } }
+    </style>
+</head>
+<body>
+        <header class="verge-top-bar">
+                                                                                <div class="pattern-layer">
+            <svg viewBox="0 0 1920 200" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="1920" height="200" fill="#000000"/>
+                <!-- Row 1: Left stripes \ -->
+                <polygon points="-200,0 0,0 200,100 0,100" fill="#00FFFF"/>
+                <polygon points="100,0 300,0 500,100 300,100" fill="#00FFFF"/>
+                <polygon points="400,0 600,0 800,100 600,100" fill="#00FFFF"/>
+                <!-- Row 1: V shape -->
+                <polygon points="700,0 900,0 1000,100 800,100" fill="#00FFFF"/>
+                <polygon points="900,0 1100,0 1000,100 800,100" fill="#00FFFF"/>
+                <!-- Row 1: Right stripes / -->
+                <polygon points="900,100 1100,100 1300,0 1100,0" fill="#00FFFF"/>
+                <polygon points="1200,100 1400,100 1600,0 1400,0" fill="#00FFFF"/>
+                <polygon points="1500,100 1700,100 1900,0 1700,0" fill="#00FFFF"/>
+                <polygon points="1800,100 2000,100 2200,0 2000,0" fill="#00FFFF"/>
+                <!-- Row 2: Left stripes \ -->
+                <polygon points="-200,100 0,100 200,200 0,200" fill="#00FFFF"/>
+                <polygon points="100,100 300,100 500,200 300,200" fill="#00FFFF"/>
+                <polygon points="400,100 600,100 800,200 600,200" fill="#00FFFF"/>
+                <!-- Row 2: V shape -->
+                <polygon points="700,100 900,100 1000,200 800,200" fill="#00FFFF"/>
+                <polygon points="900,100 1100,100 1000,200 800,200" fill="#00FFFF"/>
+                <!-- Row 2: Right stripes / -->
+                <polygon points="900,200 1100,200 1300,100 1100,100" fill="#00FFFF"/>
+                <polygon points="1200,200 1400,200 1600,100 1400,100" fill="#00FFFF"/>
+                <polygon points="1500,200 1700,200 1900,100 1700,100" fill="#00FFFF"/>
+                <polygon points="1800,200 2000,200 2200,100 2000,100" fill="#00FFFF"/>
+            </svg>
+        </div>
+        <div class="content-layer">
+            <a href="index.html" class="flex items-center"><img src="assets/logo.png" alt="The Verge OKC" class="h-16 md:h-40" style="margin-top: -10px; margin-bottom: -10px;"></a>
+            <ul class="nav-links">
+                <li><a href="about.html">About</a></li>
+                <li><a href="membership.html">Membership</a></li>
+                <li><a href="ecosystem.html">Ecosystem</a></li>
+                <li><a href="features-amenities.html">Features</a></li>
+                <li><a href="getting-started.html">Getting Started</a></li>
+                <li><a href="news-events.html">Events</a></li>
+                <li><a href="faqs.html">FAQs</a></li>
+                <li><a href="giving.html">Give</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+    
+    <!-- Mobile Menu -->
+    <nav class="mobile-menu" id="mobile-menu">
+        <a href="about.html">About</a>
+        <a href="membership.html">Membership</a>
+        <a href="ecosystem.html">Ecosystem</a>
+        <a href="features-amenities.html">Features</a>
+        <a href="getting-started.html">Getting Started</a>
+        <a href="news-events.html">Events</a>
+        <a href="faqs.html">FAQs</a>
+        <a href="giving.html">Give</a>
+    </nav>
+
+<section class="pt-24 md:pt-32 pb-12 md:pb-20 px-4 md:px-6"><div class="container mx-auto text-center"><h1 class="text-3xl md:text-6xl font-bold mb-6 gradient-text" style="font-family:'Space Grotesk',sans-serif">LET'S SEE IF YOUR QUESTION HAS A QUICK ANSWER</h1></div></section>
+
+<section class="py-12 md:py-20 px-4 md:px-6"><div class="container mx-auto max-w-4xl space-y-6">
+<div class="glass p-5 md:p-8 rounded-3xl hover-lift"><h3 class="text-2xl font-bold text-cyan mb-4"><i class="fas fa-parking mr-3"></i>What are the parking options?</h3><p class="text-offWhite leading-relaxed">Paid street parking can be used with the Flowbird app. Other paid lots are located around the area. Valet service is available for $8. Those wishing to get monthly parking passes can work with The Verge staff for various options. Street parking is free after 6 pm and on the weekends.</p></div>
+
+<div class="glass p-5 md:p-8 rounded-3xl hover-lift"><h3 class="text-2xl font-bold text-purple mb-4"><i class="fas fa-key mr-3"></i>I have a coworking membership, how do I access the building?</h3><p class="text-offWhite leading-relaxed">Members receive access credentials during onboarding. Contact our staff for assistance with building access.</p></div>
+
+<div class="glass p-5 md:p-8 rounded-3xl hover-lift"><h3 class="text-2xl font-bold text-yellow mb-4"><i class="fas fa-print mr-3"></i>How do I use the printer?</h3><p class="text-offWhite leading-relaxed">Printer instructions and access codes are provided to all members. Contact the office coordinators for assistance.</p></div>
+
+<div class="glass p-5 md:p-8 rounded-3xl hover-lift"><h3 class="text-2xl font-bold text-pink mb-4"><i class="fas fa-user-plus mr-3"></i>If I bring a guest to The Verge for the day, do they need to pay for a day pass?</h3><p class="text-offWhite leading-relaxed">Yes, guests utilizing workspace and amenities need to purchase a day pass. Contact us for details on guest policies.</p></div>
+
+<div class="glass p-5 md:p-8 rounded-3xl hover-lift"><h3 class="text-2xl font-bold text-cyan mb-4"><i class="fas fa-door-open mr-3"></i>How many hours can I book conference room space?</h3><p class="text-offWhite leading-relaxed">Booking hours depend on your membership tier. Day passes and annual memberships include 2 hours monthly, reserved desks include 3 hours, and private offices include 4 hours of monthly conference room time.</p></div>
+
+<div class="glass p-5 md:p-8 rounded-3xl hover-lift"><h3 class="text-2xl font-bold text-purple mb-4"><i class="fas fa-calendar-alt mr-3"></i>How long do private office memberships last?</h3><p class="text-offWhite leading-relaxed">Private office memberships are typically month-to-month or annual commitments. Contact nathan@vergeokc.com for specific terms.</p></div>
+
+<div class="glass p-5 md:p-8 rounded-3xl hover-lift"><h3 class="text-2xl font-bold text-yellow mb-4"><i class="fas fa-credit-card mr-3"></i>How can I pay for my membership?</h3><p class="text-offWhite leading-relaxed">We accept major credit cards, ACH transfers, and other payment methods. Payment details are provided during the application process.</p></div>
+</div></section>
+
+<section class="py-12 md:py-20 px-4 md:px-6"><div class="container mx-auto max-w-3xl text-center"><div class="glass p-6 md:p-12 rounded-3xl"><h2 class="text-xl md:text-4xl font-bold mb-6 gradient-text" style="font-family:'Space Grotesk',sans-serif">STILL HAVE QUESTIONS?</h2><p class="text-lg text-offWhite mb-8">For any other questions, please send an email to hello@vergeokc.com or give us a call at (405) 362-0756</p><a href="mailto:hello@vergeokc.com" class="inline-block bg-cyan text-dark font-bold px-8 py-4 rounded-full hover-lift">Contact Us</a></div></div></section>
+
+<footer class="py-12 px-6 border-t border-cyan/20"><div class="container mx-auto"><div class="flex flex-col md:flex-row justify-between items-center"><div class="text-2xl font-bold gradient-text mb-6 md:mb-0" style="font-family:'Space Grotesk',sans-serif">THE VERGE OKC</div><div class="flex space-x-6"><a href="https://www.linkedin.com/company/vergeokc/" class="text-cyan hover:text-purple transition"><i class="fab fa-linkedin text-2xl"></i></a><a href="https://www.instagram.com/thevergeokc/" class="text-cyan hover:text-purple transition"><i class="fab fa-instagram text-2xl"></i></a><a href="https://www.facebook.com/thevergeokc" class="text-cyan hover:text-purple transition"><i class="fab fa-facebook text-2xl"></i></a><a href="https://twitter.com/thevergeokc" class="text-cyan hover:text-purple transition"><i class="fab fa-twitter text-2xl"></i></a></div></div><div class="text-center mt-8 text-sm text-offWhite/60">M-F / 9a–5p | © 2024 The Verge OKC</div></div></footer>
+
+<script>
+const nav=document.querySelector('nav');let lastScrollTop=0;window.addEventListener('scroll',function(){const scrollTop=window.pageYOffset||document.documentElement.scrollTop;const navLinks=document.querySelector('.nav-links');if(scrollTop>100){navLinks.style.opacity='0';navLinks.style.pointerEvents='none'}else{navLinks.style.opacity='1';navLinks.style.pointerEvents='auto'}lastScrollTop=scrollTop});
+</script>
+</body></html>
+
+
+
