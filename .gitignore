@@ -1,7 +1,81 @@
-﻿# Large files that exceed GitHub's 100MB limit
+﻿# Dependencies and Package Managers
+node_modules/
+package-lock.json
+yarn.lock
+.pnp
+.pnp.js
+
+# IDE and Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+*.sublime-workspace
+*.sublime-project
+
+# OS Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+desktop.ini
+
+# Build and Distribution
+dist/
+build/
+.next/
+out/
+.nuxt/
+.cache/
+.vuepress/dist/
+.serverless/
+.fusebox/
+.dynamodb/
+.tern-port
+
+# Environment and Config
+.env
+.env.local
+.env.*.local
+*.pem
+config.local.js
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.pnpm-debug.log*
+
+# Testing
+coverage/
+.nyc_output/
+
+# Backup and Temporary Files
+*-old.html
+*.backup
+*.bak
+*.tmp
+cloudflared.exe
+
+# Large files that exceed GitHub's 100MB limit
 extracted_website/www.vergeokc.com/assets/headshots/DSC01354.png
 extracted_website/www.vergeokc.com/assets/headshots/DSC01693.png
 extracted_website/www.vergeokc.com/assets/headshots/DSC01725.png
 extracted_website/www.vergeokc.com/assets/hero-video.mp4
-extracted_website/www.vergeokc.com/cloudflared.exe
 hero/
+
+# IDE workspace files
+*.code-workspace
+.vscode-test
+*.vsix
+
+# Misc
+.env.local.js
